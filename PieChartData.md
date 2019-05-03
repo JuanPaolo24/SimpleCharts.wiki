@@ -1,13 +1,10 @@
-The main class for storing array data and customising how each data set renders into the `LineChartView`
+The main class for storing array data and customising how each data set renders into `PieChartView`
+
+## Initialize
+`init(color: UIColor,value: CGFloat,name: String)` 
 
 ## Customisation/Variable Options
 
-### Enable Features
-
-### Change Existing Parameters
-
 ### Legend
 
-### Graph Fill Options
-
-### Animation Options
+`PieChartData.setLegendShape`(legendShape) - Setting the shape of the legend for `PieChartData`. (rectangle, circle) (Default = Rectangle)
