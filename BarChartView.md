@@ -34,7 +34,7 @@ The main class for rendering bar charts.
 
 `BarChart.enableAxisCustomisation`(Bool) - pass true to enable customisation of the axis. If it is false then the max value of the data set will be taken and multiplied by 20% (for padding). This needs to be called with xAxis/yAxis minimum/maximum variables. Refer to the [xAxis and yAxis](https://github.com/JuanPaolo24/SimpleCharts/wiki/Axis) pages. (Default = false)
 
-`BarChart.enableAxisLabelCustomisation`(Bool) - pass true to enable axis label customisation. If it is false then a simple number label will be placed. This needs to be called with `setXAxisLabel`. Refer to the xAxis and yAxis pages. (Default = false)
+`BarChart.enableAxisLabelCustomisation`(Bool) - pass true to enable axis label customisation. If it is false then a simple number label will be placed. This needs to be called with `setXAxisLabel`. Refer to the [xAxis and yAxis](https://github.com/JuanPaolo24/SimpleCharts/wiki/Axis) pages. (Default = false)
 
 `BarChart.enableGridlineDash`(Bool) - pass true to enable gridlinedash. Use alongside `setGridlineDashPhase` and `setGridlineDashLengths` (Default = true)
 
