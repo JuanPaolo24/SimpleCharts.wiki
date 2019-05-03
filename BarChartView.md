@@ -10,6 +10,12 @@ The main class for rendering bar charts.
 
 `BarChart.barOrientation`(barOrientation) - accepts an enum of type `barOrientation` (vertical,horizontal) (Default = vertical)
 
+### Axis 
+
+`BarChart.xAxis` - Refer to xAxis page for customisation 
+
+`BarChart.yAxis` - Refer to yAxis page for customisation 
+
 ### Legend
 
 `BarChart.legendPosition`(legendPosition) - accepts an enum of type `legendPosition` (left, right, bottom, top, custom). When custom is selected you can set a `customXLegend`(x coordinate of the legend) and `customYLegend`(y coordinate of the legend) (Default = bottom)
