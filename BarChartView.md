@@ -12,9 +12,9 @@ The main class for rendering bar charts.
 
 ### Axis 
 
-`BarChart.xAxis` - Refer to xAxis page for customisation 
+`BarChart.xAxis` - Refer to [xAxis](https://github.com/JuanPaolo24/SimpleCharts/wiki/xAxis) page for customisation 
 
-`BarChart.yAxis` - Refer to yAxis page for customisation 
+`BarChart.yAxis` - Refer to [yAxis](https://github.com/JuanPaolo24/SimpleCharts/wiki/yAxis) page for customisation 
 
 ### Legend
 
