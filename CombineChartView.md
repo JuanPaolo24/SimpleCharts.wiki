@@ -12,9 +12,9 @@ The main class for rendering combine charts.
 
 ### Axis 
 
-`CombineChart.xAxis` - Refer to [xAxis](https://github.com/JuanPaolo24/SimpleCharts/wiki/xAxis) page for customisation 
+`CombineChart.xAxis` - Refer to [xAxis](https://github.com/JuanPaolo24/SimpleCharts/wiki/Axis) page for customisation 
 
-`CombineChart.yAxis` - Refer to [yAxis](https://github.com/JuanPaolo24/SimpleCharts/wiki/yAxis) page for customisation 
+`CombineChart.yAxis` - Refer to [yAxis](https://github.com/JuanPaolo24/SimpleCharts/wiki/Axis) page for customisation 
 
 ### Legend
 
@@ -32,7 +32,7 @@ The main class for rendering combine charts.
 
 `CombineChart.enableHighlight`(Bool) - pass true to enable highlight (Default = false)
 
-`CombineChart.enableAxisCustomisation`(Bool) - pass true to enable customisation of the axis. If it is false then the max value of the data set will be taken and multiplied by 20% (for padding). This needs to be called with xAxis/yAxis minimum/maximum variables. Refer to the xAxis and yAxis pages. (Default = false)
+`CombineChart.enableAxisCustomisation`(Bool) - pass true to enable customisation of the axis. If it is false then the max value of the data set will be taken and multiplied by 20% (for padding). This needs to be called with xAxis/yAxis minimum/maximum variables. Refer to the [xAxis and yAxis](https://github.com/JuanPaolo24/SimpleCharts/wiki/Axis) pages. (Default = false)
 
 `CombineChart.enableGridlineDash`(Bool) - pass true to enable gridlinedash. Use alongside `setGridlineDashPhase` and `setGridlineDashLengths` (Default = true)
 
