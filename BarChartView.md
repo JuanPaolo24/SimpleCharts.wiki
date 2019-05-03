@@ -12,9 +12,9 @@ The main class for rendering bar charts.
 
 ### Axis 
 
-`BarChart.xAxis` - Refer to [xAxis](https://github.com/JuanPaolo24/SimpleCharts/wiki/xAxis) page for customisation 
+`BarChart.xAxis` - Refer to [xAxis](https://github.com/JuanPaolo24/SimpleCharts/wiki/Axis) page for customisation 
 
-`BarChart.yAxis` - Refer to [yAxis](https://github.com/JuanPaolo24/SimpleCharts/wiki/yAxis) page for customisation 
+`BarChart.yAxis` - Refer to [yAxis](https://github.com/JuanPaolo24/SimpleCharts/wiki/Axis) page for customisation 
 
 ### Legend
 
@@ -32,7 +32,7 @@ The main class for rendering bar charts.
 
 `BarChart.enableHighlight`(Bool) - pass true to enable highlight (Default = false)
 
-`BarChart.enableAxisCustomisation`(Bool) - pass true to enable customisation of the axis. If it is false then the max value of the data set will be taken and multiplied by 20% (for padding). This needs to be called with xAxis/yAxis minimum/maximum variables. Refer to the xAxis and yAxis pages. (Default = false)
+`BarChart.enableAxisCustomisation`(Bool) - pass true to enable customisation of the axis. If it is false then the max value of the data set will be taken and multiplied by 20% (for padding). This needs to be called with xAxis/yAxis minimum/maximum variables. Refer to the [xAxis and yAxis](https://github.com/JuanPaolo24/SimpleCharts/wiki/Axis) pages. (Default = false)
 
 `BarChart.enableAxisLabelCustomisation`(Bool) - pass true to enable axis label customisation. If it is false then a simple number label will be placed. This needs to be called with `setXAxisLabel`. Refer to the xAxis and yAxis pages. (Default = false)
 
