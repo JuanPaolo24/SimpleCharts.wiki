@@ -10,6 +10,12 @@ The main class for rendering line charts.
 
 `LineChart.lineType`(lineType) - accepts an enum of type `lineType` (normal,bezier) (Default = normal)
 
+### Axis 
+
+`LineChart.xAxis` - Refer to xAxis page for customisation 
+
+`LineChart.yAxis` - Refer to yAxis page for customisation 
+
 ### Legend
 
 `LineChart.legendPosition`(legendPosition) - accepts an enum of type `legendPosition` (left, right, bottom, top, custom). When custom is selected you can set a `customXLegend`(x coordinate of the legend) and `customYLegend`(y coordinate of the legend) (Default = bottom)
