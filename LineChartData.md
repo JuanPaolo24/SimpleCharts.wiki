@@ -1,5 +1,8 @@
 The main class for storing array data and customising how each data set renders into the `LineChartView`
 
+## Initialize
+`init(dataset: [Double],datasetName: String)` 
+
 ## Customisation/Variable Options
 
 ### Enable Features
