@@ -1,5 +1,3 @@
-# LineChartView
-
 The main class for rendering line charts.
 
 ## Customisation/Variable Options
